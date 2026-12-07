@@ -1,4 +1,4 @@
-package Workshop1;
+package Week1.Workshop1;
 
 public class qn3 {
 
